@@ -1,4 +1,3 @@
-# Hotmart-page
 <!DOCTYPE html>
 <html lang="es">
 <head>
